@@ -1,1 +1,1 @@
-Welcome to the OK_Metodnik_on-line wiki!
+Strona Wiki na GitHubie do projektu Metodniki on-line w nauczaniu kształtującym.
